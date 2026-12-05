@@ -1,0 +1,106 @@
+*{
+    box-sizing: border-box;
+
+}
+body{
+    font-family: Georgia, serif;
+    background-color: #F7EEDB;
+    margin: 0;
+    padding:0px;
+}
+
+.header-wrapper{
+    background-image: url(draco.jpg);
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.navbar {
+    background-color: #3B231A  ;
+    display : flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+}
+
+.logo {
+    color: #F7EEDB;
+    font-size: 25px;
+    font-weight: normal;
+    
+}
+
+.nav-links{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap : 30px
+}
+.nav-links a{
+    color :#F7EEDB;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: normal;
+
+}
+.nav-links a:hover{
+    text-decoration: underline;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+.heading h1{
+    margin: 40px 0 10 0;
+    text-align: center;
+    font-size: 75px;
+    color: #4B2E2B;
+}
+.products-container{
+    max-width: 1020px;
+    margin: 40px auto;
+    text-align: center;
+}
+.product-card{
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    background-color: #FFFFFF;
+    border: 1px solid #E6DCD0;
+    border-radius: 7px;
+    padding: 25px 20px;
+    margin: 12px;
+    text-align: center;
+    overflow: hidden;
+}
+.product-image{
+    padding: 15px;
+    overflow: hidden;
+}
+.product-image img{
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+.product-card:hover .product-image img{
+    transform: scale(1.25) rotate(5deg);
+}
+.product-info h3{
+    margin: 18px 0 16px 0;
+    font-size: 27px;
+    font-weight: bold;
+    color: #6b3c37;
+}
+.product-card .price{
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: arial , sans-serif;
+    color: #ecae62;
+}

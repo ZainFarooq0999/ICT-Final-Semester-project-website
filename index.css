@@ -1,0 +1,157 @@
+body{
+    background-color: #F7EEDB;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+.header-wrapper{
+    background-image: url(images/draco.jpg);
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.navbar {
+    background-color: #3B231A  ;
+    display : flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+}
+
+.logo {
+    color: #F7EEDB;
+    font-size: 25px;
+    font-weight: normal;
+    
+}
+
+.nav-links{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap : 30px
+}
+
+.nav-links a{
+    color :#F7EEDB;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: normal;
+
+}
+
+.nav-links a:hover{
+    text-decoration: underline;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+.hero{
+    background-color: transparent;
+    padding:  80px   50px;
+    display: flex;
+    align-items: center;
+    
+}
+.hero-content{
+    max-width: 650px;
+}
+.moto{
+    display: inline-block;
+    background-color:rgba(59, 35, 26, 0.08) ;
+    color:#5A3628 ;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+}
+
+.hero-content h1{
+    color: #3B231A;
+    font-size:60px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    line-height: 1.1;
+
+}
+
+.hero-content p {
+color: #3B231A;
+font-size: 18px;
+line-height: 1.6;
+margin-top: 35px;
+margin-bottom: 30px;
+text-shadow: 0px 1px 3px rgba(0, 0, 0, 35);
+}
+
+.hero-content button{
+    background-color: #3B231A ;
+    color:#F7EEDB;
+    font-size:16px ;
+    font-weight: bold;
+    padding: 14px 32px ;
+    border: none;
+    border-radius: 25px ;
+    cursor: pointer;
+    display: flex;
+    gap: 14px;
+    margin-top: 16px;  
+    margin-bottom: 24px; 
+    transition: 0.3s ease;
+    
+}
+
+.hero-content  button:hover {
+    background-color:#F7EEDB ;
+    color: #3B231A ;
+}
+
+.bakery-highlight{
+    display: flex;
+    flex-direction: row;
+    gap: 35px;
+    margin-top: 40px;
+    padding-top: 20px ;
+    border-top: 1px solid rgba(62, 31, 13, 0.25);
+
+}
+
+ .highlight-item{
+   display: flex;
+    flex-direction: column;
+}
+
+.section2{
+    background-color:#F7EEDB ;
+    padding: 90px 50px;
+    text-align: center;
+}
+
+.paragraph{
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.paragraph h2{
+    color: #3B231A ;
+    font-size: 38px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.paragraph p{
+    color: #4A2C21;
+    font-size: 19px;
+    line-height: 1.8;
+    margin: 0;
+}
