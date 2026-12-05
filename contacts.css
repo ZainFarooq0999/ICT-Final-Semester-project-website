@@ -72,6 +72,17 @@ h4{
     display: inline-block;
     color:#5C5048;
 }
+#d2{
+    background-image: url('images/choclate background.jpeg');
+    padding-bottom: 40px;
+    padding-top: 10px;
+    background-size: cover;
+    border-bottom: 3px solid #4B2E2B;
+    background-position: center; 
+    background-repeat: no-repeat;
+    text-align: center;
+    font-size: 30px;
+}
 #d4{
     background-color: #EADBC8;
     padding: 10px 3px 10px 3px;
@@ -160,17 +171,6 @@ h4{
     background-color:#F7EEDB ;
     color: #3B231A ;
     font-weight: bold;
-}
-#d2{
-    background-image: url('../images3/contact3.jpeg');
-    padding-bottom: 40px;
-    padding-top: 10px;
-    background-size: cover;
-    border-bottom: 3px solid #4B2E2B;
-    background-position: center; 
-    background-repeat: no-repeat;
-    text-align: center;
-    font-size: 30px;
 }
 #d3
 {
